@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamus Accounting Bisnis & Investasi</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --surface: #ffffff;
+            --background: #f8fafc;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--background);
+            color: var(--text-main);
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--surface);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        h1 {
+            margin-top: 0;
+            color: var(--primary);
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 1rem;
+        }
+        .search-container {
+            margin-bottom: 1.5rem;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            font-size: 1rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-sizing: border-box;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        input[type="text"]:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        .table-wrapper {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        th, td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+        th {
+            background-color: var(--background);
+            font-weight: 600;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+        .term {
+            font-weight: 600;
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Kamus Istilah Accounting (Bisnis & Investasi)</h1>
+    
+    <div class="search-container">
+        <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Cari istilah, penjelasan, atau contoh...">
+    </div>
+
+    <div class="table-wrapper">
+        <table id="accountingTable">
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Istilah (Inggris / Indonesia)</th>
+                    <th>Penjelasan</th>
+                    <th>Contoh Penggunaan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td class="term">Asset (Aset / Harta)</td><td>Segala sesuatu yang bernilai ekonomi yang dimiliki perusahaan. Bisa dicairkan jadi uang.</td><td>Kas di bank, mesin produksi, dan gedung kantor adalah aset perusahaan.</td></tr>
+                <tr><td>2</td><td class="term">Liability (Liabilitas / Kewajiban)</td><td>Hutang atau kewajiban finansial yang harus dibayar perusahaan ke pihak lain.</td><td>Hutang bank atau tagihan dari supplier bahan baku.</td></tr>
+                <tr><td>3</td><td class="term">Equity (Ekuitas)</td><td>Kekayaan bersih perusahaan (Aset dikurangi Liabilitas). Hak milik pemegang saham.</td><td>Jika aset 10M dan hutang 4M, maka ekuitasnya adalah 6M.</td></tr>
+                <tr><td>4</td><td class="term">Revenue (Pendapatan / Omset)</td><td>Total uang yang masuk dari penjualan barang atau jasa sebelum dikurangi biaya apa pun.</td><td>Toko berhasil menjual 1.000 porsi makanan seharga Rp20.000, revenue-nya Rp20 juta.</td></tr>
+                <tr><td>5</td><td class="term">Expense (Beban / Biaya)</td><td>Uang yang dikeluarkan untuk menjalankan operasional bisnis.</td><td>Membayar gaji karyawan, listrik bulanan, dan biaya iklan.</td></tr>
+                <tr><td>6</td><td class="term">Net Income (Laba Bersih)</td><td>Keuntungan sesungguhnya setelah Revenue dikurangi semua Expenses, pajak, dan bunga.</td><td>Setelah dipotong HPP, gaji, dan pajak, perusahaan mengantongi net income Rp50 juta.</td></tr>
+                <tr><td>7</td><td class="term">Gross Profit (Laba Kotor)</td><td>Revenue dikurangi HPP (Harga Pokok Penjualan). Belum dikurangi biaya operasional.</td><td>Jual barang Rp100 ribu, modal bikinnya Rp60 ribu. Laba kotornya Rp40 ribu.</td></tr>
+                <tr><td>8</td><td class="term">COGS (Cost of Goods Sold / HPP)</td><td>Total biaya langsung yang dipakai buat memproduksi barang/jasa yang dijual.</td><td>Bahan baku daging dan kemasan box masuk ke dalam perhitungan COGS.</td></tr>
+                <tr><td>9</td><td class="term">Cash Flow (Arus Kas)</td><td>Pergerakan uang tunai yang masuk dan keluar dari perusahaan.</td><td>Meski laba bersih tinggi, kalau klien telat bayar, arus kas bisa negatif.</td></tr>
+                <tr><td>10</td><td class="term">Balance Sheet (Neraca)</td><td>Laporan yang nunjukin posisi keuangan (Aset, Kewajiban, Ekuitas) di satu waktu tertentu.</td><td>Investor melihat neraca akhir tahun untuk mengecek apakah hutang perusahaan terlalu besar.</td></tr>
+                <tr><td>11</td><td class="term">Income Statement (Laba Rugi)</td><td>Laporan yang nunjukin performa finansial (Pendapatan & Beban) selama periode tertentu.</td><td>Mengecek income statement Q1 untuk melihat apakah omset naik dibanding tahun lalu.</td></tr>
+                <tr><td>12</td><td class="term">Retained Earnings (Laba Ditahan)</td><td>Sebagian laba bersih yang nggak dibagikan ke investor, tapi diputar lagi ke dalam bisnis.</td><td>Perusahaan pakai laba ditahan tahun lalu untuk ekspansi buka 5 cabang baru.</td></tr>
+                <tr><td>13</td><td class="term">Depreciation (Penyusutan)</td><td>Penurunan nilai aset fisik (berwujud) seiring berjalannya waktu atau masa pakai.</td><td>Mobil operasional dibeli 200 juta, disusutkan nilainya 20 juta per tahun.</td></tr>
+                <tr><td>14</td><td class="term">Amortization (Amortisasi)</td><td>Mirip depresiasi, tapi untuk aset tidak berwujud (software, paten, lisensi).</td><td>Lisensi franchise berbayar 5 tahun diamortisasi setiap tahun di laporan keuangan.</td></tr>
+                <tr><td>15</td><td class="term">Accounts Receivable (Piutang)</td><td>Uang yang belum dibayar oleh klien/customer atas barang yang sudah mereka terima.</td><td>Klien B2B baru akan bayar invoice 30 hari lagi, uangnya dicatat sebagai piutang.</td></tr>
+                <tr><td>16</td><td class="term">Accounts Payable (Hutang Usaha)</td><td>Uang yang perusahaan berutang ke supplier untuk barang/jasa yang sudah dibeli dengan kredit.</td><td>Beli bahan baku dari vendor tapi bayarnya bulan depan, ini masuk hutang usaha.</td></tr>
+                <tr><td>17</td><td class="term">Inventory (Persediaan)</td><td>Barang jadi, setengah jadi, atau bahan baku yang disimpan untuk dijual/diproduksi.</td><td>Tumpukan stok barang di gudang yang belum terjual.</td></tr>
+                <tr><td>18</td><td class="term">Working Capital (Modal Kerja)</td><td>Aset lancar dikurangi kewajiban lancar. Dipakai buat operasional harian.</td><td>Perusahaan butuh suntikan modal kerja buat nutup gaji sambil nunggu klien bayar.</td></tr>
+                <tr><td>19</td><td class="term">ROI (Return on Investment)</td><td>Persentase keuntungan atau kerugian relatif terhadap modal investasi awal.</td><td>Investasi iklan 10 juta menghasilkan profit 15 juta, ROI-nya 50%.</td></tr>
+                <tr><td>20</td><td class="term">ROE (Return on Equity)</td><td>Mengukur seberapa efisien perusahaan pakai uang pemegang saham buat cetak laba.</td><td>Perusahaan dengan ROE 20% berarti tiap Rp100 modal investor menghasilkan laba Rp20.</td></tr>
+                <tr><td>21</td><td class="term">ROA (Return on Assets)</td><td>Mengukur seberapa efisien perusahaan pakai total asetnya buat menghasilkan laba.</td><td>Manajemen baru berhasil menaikkan ROA dari 5% ke 8% dengan memaksimalkan fungsi pabrik.</td></tr>
+                <tr><td>22</td><td class="term">EBITDA</td><td>Laba sebelum bunga, pajak, depresiasi, dan amortisasi. Indikator murni kekuatan operasional.</td><td>Startup tech sering pakai metrik EBITDA untuk pamer performa operasional sebelum dipotong beban lain.</td></tr>
+                <tr><td>23</td><td class="term">EPS (Earnings Per Share)</td><td>Laba bersih dibagi jumlah lembar saham yang beredar.</td><td>Saham emiten A punya EPS Rp500 perak per lembar sahamnya tahun ini.</td></tr>
+                <tr><td>24</td><td class="term">PER (Price to Earnings Ratio)</td><td>Harga saham dibagi dengan EPS. Mengukur apakah saham kemahalan atau undervalued.</td><td>Beli saham dengan PER 10x berarti butuh 10 tahun buat balik modal dari labanya.</td></tr>
+                <tr><td>25</td><td class="term">PBV (Price to Book Value)</td><td>Harga saham dibagi dengan nilai buku per saham (ekuitas).</td><td>Saham dengan PBV di bawah 1 biasanya dilirik *value investor* karena dianggap murah.</td></tr>
+                <tr><td>26</td><td class="term">Dividend (Dividen)</td><td>Porsi laba bersih yang dibagikan tunai kepada para pemegang saham.</td><td>Bulan depan emiten ini mau bagi dividen Rp50 per lembar saham.</td></tr>
+                <tr><td>27</td><td class="term">Liquidity (Likuiditas)</td><td>Kemampuan perusahaan mengubah aset menjadi uang tunai untuk bayar kewajiban jangka pendek.</td><td>Karena banyak asetnya berupa gedung (susah dijual cepat), likuiditas perusahaan jadi rendah.</td></tr>
+                <tr><td>28</td><td class="term">Solvency (Solvabilitas)</td><td>Kemampuan perusahaan memenuhi kewajiban jangka panjangnya (bertahan hidup).</td><td>Bank mengecek solvabilitas bisnis sebelum acc pinjaman tenor 5 tahun.</td></tr>
+                <tr><td>29</td><td class="term">Current Ratio (Rasio Lancar)</td><td>Aset lancar dibagi utang lancar. Indikator standar likuiditas.</td><td>Current ratio 2.0 berarti perusahaan punya aset lancar 2x lipat dari hutang jangka pendeknya.</td></tr>
+                <tr><td>30</td><td class="term">DER (Debt to Equity Ratio)</td><td>Total utang dibagi total ekuitas. Menunjukkan seberapa agresif bisnis dibiayai utang.</td><td>Perusahaan dengan DER 3x berisiko tinggi saat krisis karena utangnya jauh lebih besar dari modal sendiri.</td></tr>
+                <tr><td>31</td><td class="term">Capital Expenditure (CapEx)</td><td>Dana yang dipakai buat beli, rawat, atau upgrade aset fisik jangka panjang.</td><td>Beli mesin roasting kopi baru seharga Rp500 juta masuk ke dalam budget CapEx.</td></tr>
+                <tr><td>32</td><td class="term">Operating Expenses (OpEx)</td><td>Biaya operasional harian yang gak terkait langsung sama produksi barang.</td><td>Gaji tim admin, sewa kantor, dan langganan internet masuk ke OpEx.</td></tr>
+                <tr><td>33</td><td class="term">Margin</td><td>Selisih antara pendapatan dengan biaya, biasanya disajikan dalam persentase.</td><td>Naikin harga jual atau nekan biaya HPP adalah cara naikin margin bisnis.</td></tr>
+                <tr><td>34</td><td class="term">Break-Even Point (BEP)</td><td>Titik impas. Kondisi di mana total pendapatan sama persis dengan total biaya (tidak untung/rugi).</td><td>Kita harus jual minimal 500 unit bulan ini cuma buat capai BEP.</td></tr>
+                <tr><td>35</td><td class="term">Valuation (Valuasi)</td><td>Proses menentukan nilai ekonomi atau harga wajar dari sebuah bisnis/perusahaan.</td><td>Setelah dapat pendanaan, valuasi startup tersebut tembus $1 Juta.</td></tr>
+                <tr><td>36</td><td class="term">Goodwill</td><td>Aset tak berwujud yang muncul saat satu perusahaan beli perusahaan lain di atas nilai buku.</td><td>Reputasi brand yang kuat dan loyalitas pelanggan dihitung sebagai goodwill saat akuisisi.</td></tr>
+                <tr><td>37</td><td class="term">Intangible Asset (Aset Tak Berwujud)</td><td>Aset yang punya nilai tapi gak punya bentuk fisik.</td><td>Hak cipta, paten resep, dan trademark nama brand adalah aset tak berwujud.</td></tr>
+                <tr><td>38</td><td class="term">Tangible Asset (Aset Berwujud)</td><td>Aset fisik yang bisa disentuh dan diukur langsung.</td><td>Laptop, meja kantor, dan inventaris bahan baku.</td></tr>
+                <tr><td>39</td><td class="term">Overhead</td><td>Biaya bisnis yang terus berjalan terlepas dari banyak/sedikitnya produksi.</td><td>Sewa ruko adalah biaya overhead tetap walau toko lagi sepi pembeli.</td></tr>
+                <tr><td>40</td><td class="term">Accrual Basis</td><td>Metode pencatatan di mana pendapatan/beban dicatat saat transaksi terjadi, walau uang belum pindah.</td><td>Invoice sudah dikirim, pendapatan langsung dicatat hari ini walau klien bayar bulan depan.</td></tr>
+                <tr><td>41</td><td class="term">Cash Basis</td><td>Metode pencatatan di mana transaksi baru dicatat saat uang tunai benar-benar diterima/dikeluarkan.</td><td>Pendapatan baru diakui saat uang transferan klien sudah masuk ke rekening.</td></tr>
+                <tr><td>42</td><td class="term">Fiscal Year (Tahun Fiskal)</td><td>Periode 12 bulan yang dipakai buat keperluan akuntansi dan pajak, gak harus Januari-Desember.</td><td>Tahun fiskal perusahaan ini dimulai bulan April dan berakhir Maret tahun depan.</td></tr>
+                <tr><td>43</td><td class="term">Audit</td><td>Pemeriksaan laporan keuangan oleh pihak independen untuk memastikan akurasi dan kepatuhan.</td><td>Laporan keuangan harus lewat proses audit KAP sebelum dirilis ke publik.</td></tr>
+                <tr><td>44</td><td class="term">Ledger (Buku Besar)</td><td>Catatan utama yang merangkum semua aktivitas transaksi dari semua akun keuangan.</td><td>Akuntan memindahkan catatan harian ke buku besar untuk melihat saldo akhir akun Kas.</td></tr>
+                <tr><td>45</td><td class="term">Journal Entry (Entri Jurnal)</td><td>Pencatatan awal dari setiap transaksi keuangan ke dalam sistem akuntansi (debit/kredit).</td><td>Membeli barang tunai dicatat dengan jurnal: Debit Persediaan, Kredit Kas.</td></tr>
+                <tr><td>46</td><td class="term">Trial Balance (Neraca Saldo)</td><td>Daftar semua saldo akun buku besar untuk memastikan total Debit sama dengan total Kredit.</td><td>Sebelum bikin laporan akhir, akuntan mengecek trial balance untuk mendeteksi salah input.</td></tr>
+                <tr><td>47</td><td class="term">Burn Rate</td><td>Kecepatan perusahaan menghabiskan uang tunainya sebelum menghasilkan arus kas positif.</td><td>Dengan burn rate 100 juta/bulan dan sisa kas 1 Miliar, perusahaan cuma bisa bertahan 10 bulan.</td></tr>
+                <tr><td>48</td><td class="term">Run Rate</td><td>Proyeksi kinerja keuangan ke depan berdasarkan data saat ini.</td><td>Kalau bulan ini omset 50 juta, run rate tahunan perusahaan diasumsikan 600 juta.</td></tr>
+                <tr><td>49</td><td class="term">Leverage</td><td>Penggunaan modal pinjaman (utang) untuk mendanai investasi dengan harapan untung lebih besar.</td><td>Perusahaan pakai leverage untuk beli kompetitornya tanpa harus menguras kas internal.</td></tr>
+                <tr><td>50</td><td class="term">Profit Margin</td><td>Rasio profitabilitas dari laba bersih dibagi total pendapatan, dalam persen.</td><td>Industri jasa *coaching* atau *consulting* biasanya punya profit margin yang jauh lebih tebal dibanding ritel.</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script>
+function filterTable() {
+    let input = document.getElementById("searchInput");
+    let filter = input.value.toLowerCase();
+    let table = document.getElementById("accountingTable");
+    let tr = table.getElementsByTagName("tr");
+
+    for (let i = 1; i < tr.length; i++) {
+        let tdTerm = tr[i].getElementsByTagName("td")[1];
+        let tdDesc = tr[i].getElementsByTagName("td")[2];
+        let tdEx = tr[i].getElementsByTagName("td")[3];
+        
+        if (tdTerm || tdDesc || tdEx) {
+            let termValue = tdTerm.textContent || tdTerm.innerText;
+            let descValue = tdDesc.textContent || tdDesc.innerText;
+            let exValue = tdEx.textContent || tdEx.innerText;
+            
+            if (termValue.toLowerCase().indexOf(filter) > -1 || 
+                descValue.toLowerCase().indexOf(filter) > -1 ||
+                exValue.toLowerCase().indexOf(filter) > -1) {
+                tr[i].style.display = "";
+            } else {
+                tr[i].style.display = "none";
+            }
+        }       
+    }
+}
+</script>
+
+</body>
+</html>
